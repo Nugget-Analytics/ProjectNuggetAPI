@@ -21,6 +21,7 @@ client, client
 platforms, platforms
 fly, fly
 frozone, frozone
+test, test
 black, black
 white, white
 hole, hole
